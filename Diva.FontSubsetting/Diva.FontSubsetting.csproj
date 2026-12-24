@@ -8,6 +8,9 @@
         <DebugType>embedded</DebugType>
         <TargetFrameworks>net10.0;net8.0</TargetFrameworks>
         <Version>1.0.9</Version>
+        <!-- IKVM0100: Class "com.ibm.icu.charset.CharsetICU" not found
+             sfntly の NameTable が参照する ICU4J を同梱していないために出る。意図したものなので抑止する（README の「ICU4J を同梱していない理由」を参照） -->
+        <MSBuildWarningsAsMessages>$(MSBuildWarningsAsMessages);IKVM0100</MSBuildWarningsAsMessages>
     </PropertyGroup>
 
     <ItemGroup>
